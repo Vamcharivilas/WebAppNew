@@ -1,0 +1,13 @@
+.notifyChk {
+    flex: none;
+    margin-right: 2.5px;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+}
+
+/* input[type=checkbox] {
+    flex: none;
+} */

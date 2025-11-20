@@ -1,0 +1,53 @@
+.alertZindex
+{
+    z-index: 999999 !important;
+    margin-top: 10px;
+}
+.btn-closeAlert
+{
+    cursor: pointer;
+}
+.alert
+{
+ width: 350px;
+max-width: 100%;
+font-size: 0.875rem;
+pointer-events: auto;
+background-color: rgba(255, 255, 255, 0.85);
+background-clip: padding-box;
+border: 1px solid rgba(0, 0, 0, 0.1);
+-webkit-box-shadow: 0 0.4375rem 0.875rem 0 rgba(65, 69, 88, 0.1), 0 3px 6px 0 rgba(0, 0, 0, 0.07);
+box-shadow: 0 0.4375rem 0.875rem 0 rgba(65, 69, 88, 0.1), 0 3px 6px 0 rgba(0, 0, 0, 0.07) !important;
+border-radius: 0.25rem;
+}
+.alertDanger
+{
+    /* border-left: 4px solid #ff9800 !important; */
+    border-left: 4px solid #c09853 !important;
+}
+.errorborder
+{
+    border-left: 4px solid #bc272e !important;
+}
+.btn-closeAlert{
+    font-weight: bold;
+    color: black;
+}
+.alertSuccess{
+    width: 380px;
+    max-width: 100%;
+}
+.alertindex{
+    margin-top: 120px !important;
+}
+.alerthist{
+    margin-top: 70px !important;
+}
+.alerthist-ip
+{
+    margin-top: 100px !important;
+    position: fixed !important;
+}
+.alertDanger {
+    position: fixed;
+}

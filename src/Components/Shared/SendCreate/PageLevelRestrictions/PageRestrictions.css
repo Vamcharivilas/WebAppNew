@@ -1,0 +1,69 @@
+.add-rule {
+    padding: 0.55rem 0.4rem;
+    font-size: 14px;
+    width: 150px;
+    box-shadow: 0 8px 6px -6px #55555554;
+}
+
+.page-restTh th {
+    padding: 0.8rem;
+    vertical-align: middle;
+    text-align: center;
+}
+.add-rule.disabled,
+.add-rule.disabled:hover {
+    cursor: not-allowed;
+    pointer-events: all;
+}
+.WrapText{
+    inline-size: 28%;
+    word-break: break-all;
+    word-wrap: break-word;
+  }
+  .txtNote{
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+  }
+  .noteText{
+    margin-top: "-8px";
+    color: #000;
+  }
+  .custom-inputBorder option {
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+.pageTooltip {
+  position: relative;
+  top: 1px;
+
+  /* font-size: 18px; */
+}
+
+
+.pageTooltipText.react-tooltip {
+  width: auto !important;
+  max-width: 100%;
+  text-align: center;
+  max-height: 60%;
+  overflow-y: auto;
+  white-space: nowrap;
+  word-break: keep-all;
+
+
+
+}
+
+.pageNum-tooltip-text {
+  color: #000;
+  /* font-size: 13px; */
+
+  text-align: left;
+  text-wrap: wrap;
+  /* font-family: Helvetica, "Trebuchet MS", Verdana, sans-serif; */
+}

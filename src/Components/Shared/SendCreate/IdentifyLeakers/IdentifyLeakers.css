@@ -1,0 +1,119 @@
+/* .modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 300px;
+} */
+/* .modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1040;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+} */
+
+
+.idleakers>.modal-dialog {
+    margin-top: 55px;
+    max-width: 600px !important;
+}
+.idleaker-text > .row > div > .form-control, .idliker-group
+{
+    border: 1px solid #adadad !important;
+    box-shadow: none !important;
+    border-radius: 3px !important;
+}
+.idliker-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.idliker-group input,
+.idliker-group select {
+  border-radius: 0; /* disables conflicting rounded corners */
+  height: 42px; /* or whatever height you need */
+   box-shadow: none !important;
+   border: none !important;
+}
+.idliker-group select {
+   border-right: 1px solid #adadad !important;
+}
+.idliker-setting select{
+     border: none !important;
+}
+
+.idliker-group input:first-child {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.idliker-group select:last-child {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.idleaker-page > .nav-tabs {
+    position: relative;
+    min-height: 42px;
+    margin: 0;
+    padding-left: 5px;
+    text-align: left;
+    cursor: auto;
+    border: none;
+    z-index: 1;
+    /* background-color: #f1f2f6; */
+    /* background-color: #ecf3fe; */
+    background-color: #f2f4f8;
+    background-color: #eeedfd;
+    border-bottom: 1px solid rgba(9, 30, 66, 0.14);
+}
+.idleaker-page > .nav-tabs li[role="presentation"] {
+    display: inline-block;
+    height: 42px;
+    border: none;
+    margin-right: 20px;
+}
+.idleaker-page > .nav-tabs li[role="presentation"] a[role="tab"] {
+    height: 42px;
+    margin: 0;
+    padding: 0px 10px;
+    padding-top: 4px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: none;
+    text-align: center;
+    letter-spacing: 0.25px;
+    color: #111;
+    /* color: #0075AD; */
+    background: none;
+    border: none;
+    transition: color 0.3s ease, box-shadow 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+.idleaker-footer
+{
+      padding: 0.35rem 0.7rem !important;
+      border-top: 1px solid #dee2e6 !important;
+}
+.idleaker-footer > .btn-danger, .idleaker-footer > .btn-primary
+{
+    height: 34px ;
+    line-height: 3px;
+    width: 100px !important;
+}

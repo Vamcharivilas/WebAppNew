@@ -1,0 +1,9 @@
+
+.footerLinks{
+    /* color:#bc272e; */
+    color: #82c4f9;
+    font-weight: 600;
+}
+.footerLinks:hover{
+    color: #7dc2f9;
+}
